@@ -1,0 +1,1 @@
+AstraX.ico goes here. Use the AstraX.ico file from the previous package.

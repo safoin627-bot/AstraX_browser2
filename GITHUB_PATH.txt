@@ -1,0 +1,14 @@
+Put the workflow file here:
+
+.github/workflows/build.yml
+
+The other files stay in the repository root:
+
+AstraX.csproj
+Program.cs
+MainForm.cs
+AstraX.ico
+README.md
+
+Important: GitHub normally hides dot-folders in some upload views. The easiest method is to create
+.github/workflows manually in the repository, then create build.yml inside it and paste build-workflow.yml.
